@@ -1,0 +1,41 @@
+@media all and (min-width: 1400px) {
+  .container {
+    width: 1170px;
+  }
+}
+
+
+@media all and (max-width: 768px) {
+  .container {
+    max-width: 100%;
+    width: 100%;
+    margin-inline: 0;
+    padding-inline: 10px;
+  }
+}
+
+
+
+@media all and (max-width: 1200px) {
+
+  .myname,
+  .auto-type {
+    font-size: 2.75rem;
+  }
+
+}
+
+@media all and (min-width: 1200px) {
+  .cont-form {
+    width: 80% !important;
+  }
+}
+
+
+@media all and (max-width: 768px) {
+
+  .myname,
+  .auto-type {
+    font-size: 1.875rem;
+  }
+}
